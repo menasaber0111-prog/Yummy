@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy </title>
+    <!-- * fav icon -->
+     <link rel="icon" href="images/chef.png">
+    <!-- * Boostrap file -->
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <!-- * font awesome -->
+    <link rel="stylesheet" href="css/all.min.css" />
+    <!-- * media file -->
+    <link rel="stylesheet" href="css/media.css" />
+    <!-- * style file -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!--* Side Navigation -->
+    <nav class="side-nav" id="sideNav">
+      <div class="nav-tab" id="navTab">
+        <i class="fa-solid fa-bars fa-2x"></i>
+      </div>
+      <div class="nav-content">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#" data-section="search">Search</a></li>
+          <li><a href="#" data-section="categories">Categories</a></li>
+          <li><a href="#" data-section="area">Area</a></li>
+          <li><a href="#" data-section="ingredients">Ingredients</a></li>
+          <li><a href="#" data-section="contact">Contact Us</a></li>
+        </ul>
+        <div class="nav-footer">
+          <div class="social-links">
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-twitter"></i>
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <p class="copyright">Copyright Â© 2024 All Rights Reserved.</p>
+        </div>
+      </div>
+    </nav>
+
+    <!--* Main Content -->
+    <div class="main-content" id="mainContent">
+      <!-- Loading Spinner -->
+      <div class="loading-spinner" id="loadingSpinner">
+        <i class="fas fa-spinner fa-spin fa-3x"></i>
+      </div>
+
+      <!--* Search Section -->
+      <div class="section-content" id="searchSection">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control search-input"
+                id="searchByName"
+                placeholder="Search By Name"
+              />
+            </div>
+            <div class="col-md-6">
+              <input
+                type="text"
+                class="form-control search-input"
+                id="searchByLetter"
+                placeholder="Search By First Letter"
+                maxlength="1"
+              />
+            </div>
+          </div>
+          <div class="row g-4 mt-3" id="searchResults"></div>
+        </div>
+      </div>
+
+      <!--* Categories Section -->
+      <div class="section-content" id="categoriesSection">
+        <div class="container">
+          <div class="row g-4" id="categoriesResults"></div>
+        </div>
+      </div>
+
+      <!--* Area Section -->
+      <div class="section-content" id="areaSection">
+        <div class="container">
+          <div class="row g-4" id="areaResults"></div>
+        </div>
+      </div>
+
+      <!--* Ingredients Section -->
+      <div class="section-content" id="ingredientsSection">
+        <div class="container">
+          <div class="row g-4" id="ingredientsResults"></div>
+        </div>
+      </div>
+
+      <!--* Contact Section -->
+      <div class="section-content" id="contactSection">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-md-8">
+              <form id="contactForm">
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <input
+                      type="text"
+                      class="form-control contact-input"
+                      id="nameInput"
+                      placeholder="Enter Your Name"
+                    />
+                    <div class="alert alert-danger mt-2 d-none" id="nameAlert">
+                      Special characters and numbers not allowed
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <input
+                      type="email"
+                      class="form-control contact-input"
+                      id="emailInput"
+                      placeholder="Enter Your Email"
+                    />
+                    <div class="alert alert-danger mt-2 d-none" id="emailAlert">
+                      Email not valid *exemple@yyy.zzz
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <input
+                      type="tel"
+                      class="form-control contact-input"
+                      id="phoneInput"
+                      placeholder="Enter Your Phone"
+                    />
+                    <div class="alert alert-danger mt-2 d-none" id="phoneAlert">
+                      Enter valid Phone Number
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <input
+                      type="number"
+                      class="form-control contact-input"
+                      id="ageInput"
+                      placeholder="Enter Your Age"
+                    />
+                    <div class="alert alert-danger mt-2 d-none" id="ageAlert">
+                      Enter valid age
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <input
+                      type="password"
+                      class="form-control contact-input"
+                      id="passwordInput"
+                      placeholder="Enter Your Password"
+                    />
+                    <div class="alert alert-danger mt-2 d-none" id="passwordAlert">
+                      Enter valid password *Minimum eight characters, at least one letter and one number
+                    </div>
+                  </div>
+                  <div class="col-md-6">
+                    <input
+                      type="password"
+                      class="form-control contact-input"
+                      id="repasswordInput"
+                      placeholder="Repassword"
+                    />
+                    <div class="alert alert-danger mt-2 d-none" id="repasswordAlert">
+                      Enter valid repassword
+                    </div>
+                  </div>
+                  <div class="col-12 text-center">
+                    <button
+                      type="submit"
+                      class="btn btn-outline-danger px-5"
+                      id="submitBtn"
+                      disabled
+                    >
+                      Submit
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!--* Meals Section -->
+      <div class="section-content active" id="mealsSection">
+        <div class="container">
+          <div class="row g-4" id="mealsResults"></div>
+        </div>
+      </div>
+
+      <!--* Meal Details Section -->
+      <div class="section-content" id="mealDetailsSection">
+        <div class="container" id="mealDetails"></div>
+      </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
